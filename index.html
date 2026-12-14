@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Masum Parvej – IT Infrastructure &amp; Systems</title>
+<meta name="description" content="Portfolio of Md. Masum Parvej, Senior Executive (IT): networks, Proxmox clusters, firewalls, backup and disaster recovery, and multi-site IT in Dhaka, Bangladesh.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖧</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3F5F7; --card:#FFFFFF; --ink:#0F1B2D; --steel:#52627A; --line:#CBD3DC; --cable:#D9480F; --navy:#1F3A6E;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#0E1622;--card:#152133;--ink:#E8EEF6;--steel:#93A3BA;--line:#2A3A52;--cable:#FF8A4C;--navy:#8FB0F0}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cable);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+nav strong{font-family:var(--head);font-size:1.1rem}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--steel);text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding:64px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.id{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.id img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.id span{color:var(--steel);font-weight:500}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:700;letter-spacing:-.025em}
+.hero p.lead{font-size:1.2rem;max-width:34em;margin:22px 0 28px;color:var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--cable);border-color:var(--cable);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.facts{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap;color:var(--steel);font-size:.95rem}
+.facts b{display:block;font-family:var(--head);font-size:1.6rem;color:var(--ink)}
+
+/* network map */
+.map{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.map svg{width:100%;height:auto;display:block}
+.map .cap{margin:8px 4px 0;font-size:.85rem;color:var(--steel)}
+.link{stroke:var(--cable);stroke-width:2;fill:none;stroke-dasharray:var(--len,300);stroke-dashoffset:var(--len,300);animation:draw 1.1s ease-out forwards}
+.l1{animation-delay:.1s}.l2{animation-delay:.25s}.l3{animation-delay:.4s}.l4{animation-delay:.55s}.l5{animation-delay:.7s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.node rect{fill:var(--card);stroke:var(--navy);stroke-width:1.5}
+.node.hub rect{fill:var(--navy);stroke:var(--navy)}
+.node text{fill:var(--ink);font:600 12px var(--body)}
+.node.hub text{fill:#fff}
+.node .sub{font:400 10.5px var(--body);fill:var(--steel)}
+.node.hub .sub{fill:#D6E0F5}
+@media (prefers-reduced-motion:reduce){.link{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+
+/* sections */
+section{padding:56px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.7rem,3.4vw,2.2rem);margin-bottom:28px;letter-spacing:-.015em}
+.jobs{display:grid;gap:40px}
+.job{display:grid;grid-template-columns:200px 1fr;gap:28px}
+.job .when{color:var(--steel);font-size:.95rem;font-weight:500}
+.job h3{font-size:1.35rem;margin-bottom:2px}
+.job .org{color:var(--steel);margin:0 0 14px}
+.job ul{margin:0;padding-left:1.1em;max-width:66ch}
+.job li{margin-bottom:7px}
+.job li::marker{color:var(--cable)}
+.proj{margin-top:20px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--cable);border-radius:6px;max-width:66ch}
+.proj h4{margin:0 0 8px;font:600 1rem var(--head)}
+.proj ul{padding-left:1.1em}
+.proj li{margin-bottom:5px;font-size:.98rem}
+
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+.skill h3{font-size:1.1rem;margin-bottom:12px}
+.skill ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+.skill li{font-size:.9rem;padding:3px 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper)}
+
+table{width:100%;border-collapse:collapse;font-size:.98rem}
+th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--steel);font-weight:500;font-size:.9rem}
+.tablewrap{overflow-x:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.award{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;max-width:66ch}
+.contact p{max-width:52ch}
+.contact ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--steel);font-size:.9rem}
+
+@media (max-width:860px){
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:6px}
+  .skills{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <strong>Masum Parvej</strong>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#training">Training</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="id">
+        <img src="profile.jpg" alt="Portrait of Md. Masum Parvej">
+        <span>Senior Executive, IT · Dhaka, Bangladesh</span>
+      </div>
+      <h1>Md. Masum Parvej</h1>
+      <p class="lead">I run the networks, servers, backups and security that keep a head office, a factory and several sister companies online. I also lead the IT support team behind them.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:masumparvej.bubt@gmail.com">Email me</a>
+        <a class="btn" href="https://linkedin.com/in/mdmasumparvej" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="Md_Masum_Parvej_CV.pdf">Download CV</a>
+      </div>
+      <div class="facts">
+        <div><b>4.5+</b>years in IT</div>
+        <div><b>6</b>sites supported</div>
+        <div><b>HA</b>Proxmox clusters</div>
+      </div>
+    </div>
+
+    <figure class="map" style="margin:0">
+      <svg viewBox="0 0 460 340" role="img" aria-label="Diagram of a head-office data center linked to the factory, stores and three sister-concern offices">
+        <g fill="none">
+          <path class="link l1" style="--len:170" d="M230 170 L90 70"/>
+          <path class="link l2" style="--len:170" d="M230 170 L370 70"/>
+          <path class="link l3" style="--len:150" d="M230 170 L80 200"/>
+          <path class="link l4" style="--len:160" d="M230 170 L380 215"/>
+          <path class="link l5" style="--len:170" d="M230 170 L230 290"/>
+        </g>
+        <g class="node hub"><rect x="160" y="140" width="140" height="60" rx="8"/><text x="230" y="167" text-anchor="middle">Data center</text><text class="sub" x="230" y="184" text-anchor="middle">Head office · Bashundhara</text></g>
+        <g class="node"><rect x="20" y="40" width="140" height="48" rx="8"/><text x="90" y="62" text-anchor="middle">Factory</text><text class="sub" x="90" y="78" text-anchor="middle">LAN · Wi-Fi · CCTV</text></g>
+        <g class="node"><rect x="300" y="40" width="140" height="48" rx="8"/><text x="370" y="62" text-anchor="middle">Stores</text><text class="sub" x="370" y="78" text-anchor="middle">Multi-site networking</text></g>
+        <g class="node"><rect x="10" y="176" width="140" height="48" rx="8"/><text x="80" y="198" text-anchor="middle">Spicerra Food Craft</text><text class="sub" x="80" y="214" text-anchor="middle">Workplace IT setup</text></g>
+        <g class="node"><rect x="310" y="191" width="140" height="48" rx="8"/><text x="380" y="213" text-anchor="middle">R4S Solution</text><text class="sub" x="380" y="229" text-anchor="middle">Office + backup server</text></g>
+        <g class="node"><rect x="160" y="266" width="140" height="48" rx="8"/><text x="230" y="288" text-anchor="middle">Vistanex Holding</text><text class="sub" x="230" y="304" text-anchor="middle">LAN · IP-PBX · CCTV</text></g>
+      </svg>
+      <figcaption class="cap">The sites I support, all linked back to one data center I designed.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p style="max-width:66ch;margin:0">IT infrastructure and systems support professional with 4.5+ years of experience managing networks, servers, Wi-Fi, user accounts and email, IT assets, CCTV and biometric systems across a head office, factory and multiple sister-concern sites. I coordinate ISPs and vendors to keep operations uninterrupted, including IT procurement and repairs. My strengths are backup and disaster recovery, firewall security, ERP support and IT documentation (SOPs). Trained in CCNA, MikroTik, RedHat, Proxmox and FortiGate NSE4.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="jobs">
+
+      <article class="job">
+        <div class="when">Jun 2023 – Present<br>3 yrs 6 mos</div>
+        <div>
+          <h3>Sr. Executive (IT)</h3>
+          <p class="org">Tritech Building Services Ltd. · Bashundhara, Dhaka</p>
+          <ul>
+            <li>Lead and supervise the IT support team, assigning daily tasks and following up on support, maintenance and installation work.</li>
+            <li>Configure and maintain LAN/WAN, Wi-Fi, VPN, MikroTik and Cisco networks across the head office, factory, stores and sister-concern offices, enforcing network security.</li>
+            <li>Administer Proxmox VE HA clusters with auto-failover; provision Linux production environments for Frappe and ERPNext and support ERP users.</li>
+            <li>Manage daily automated backups, offsite retention and disaster recovery for business-critical data.</li>
+            <li>Maintain IT security through antivirus/endpoint protection, firewall rules and cybersecurity best practices, with documentation and compliance records.</li>
+            <li>Deploy and manage Zimbra Mail Server, Proxmox Mail Gateway and Microsoft 365; handle onboarding/offboarding, accounts, access permissions and IT clearance.</li>
+            <li>Monitor and maintain IP CCTV, IP PBX/VoIP and biometric access control with HR attendance integration.</li>
+            <li>Maintain helpdesk tickets, IT asset inventory and SOPs; support computers, printers, projectors, boardroom AV, online meetings, events and factory IT setups.</li>
+            <li>Coordinate with vendors, suppliers and ISPs for procurement, repairs and issue resolution.</li>
+            <li>Maintain the core UPS system (40KVA and 3KVA) for uninterrupted IT operations.</li>
+          </ul>
+          <div class="proj">
+            <h4>Projects</h4>
+            <ul>
+              <li><strong>Tritech Building Services Ltd.</strong> Designed the data center; deployed IP CCTV and multi-site store networking.</li>
+              <li><strong>Spicerra Food Craft Ltd.</strong> (sister concern) Overseeing full-scale workplace IT setup, ongoing.</li>
+              <li><strong>R4S Solution Ltd.</strong> (sister concern) Completed full office IT setup, including backup server.</li>
+              <li><strong>Vistanex Holding Ltd.</strong> (sister concern) Completed full corporate office IT setup: LAN, IP-PBX, CCTV and Dish line.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">May 2022 – Jun 2023<br>1 yr 1 mo</div>
+        <div>
+          <h3>Executive (IT)</h3>
+          <p class="org">Fashion Step Ltd. (Garments Factory) · Tongi, Gazipur</p>
+          <ul>
+            <li>Provided L1/L2 onsite and remote helpdesk support for hardware, software, OS and network issues.</li>
+            <li>Configured and maintained MikroTik and Cisco routers and switches, firewalls and IP telephony (IP Phone/PABX).</li>
+            <li>Maintained IT assets (CCTV, biometrics, UPS, PCs, printers) and handled vendor procurement.</li>
+            <li>Administered Windows Server and Linux, Samba, DNS and web hosting; managed user accounts through the Microsoft 365 Admin Panel.</li>
+            <li>Supported ERP, Payroll and Production modules, worked with implementation teams, and managed IE &amp; HR software databases.</li>
+            <li>Ran daily automated system backups with disaster recovery plans.</li>
+          </ul>
+          <div class="proj">
+            <h4>Projects</h4>
+            <ul>
+              <li><strong>Fashion Step Ltd.</strong> Upgraded factory analog CCTV to digital; set up an office-to-store Ubiquiti radio link.</li>
+              <li><strong>Billah Resources Ltd.</strong> (sister concern) Set up MikroTik router and CCTV system.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">Oct 2021 – Feb 2022<br>5 mos</div>
+        <div>
+          <h3>Electrical Intern</h3>
+          <p class="org">Sun Yad Polyvinyl Ltd. · Joydebpur, Gazipur</p>
+          <ul>
+            <li>Maintained and troubleshot industrial electrical equipment: VFDs, inverters, AC/DC motors, power factor improvement plants, transformers and sensors.</li>
+            <li>Operated Waukesha gas generators and industrial boilers; performed basic PLC programming.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill"><h3>Infrastructure and network</h3><ul>
+        <li>LAN/WAN</li><li>Wi-Fi</li><li>VPN</li><li>MikroTik</li><li>Cisco</li><li>UniFi (VLAN, STP)</li><li>Ubiquiti radio links</li><li>DNS</li><li>DHCP</li><li>Multi-site networking</li><li>ISP coordination</li></ul></div>
+      <div class="skill"><h3>Security and governance</h3><ul>
+        <li>FortiGate firewall</li><li>Network security</li><li>Endpoint protection</li><li>Access and permissions</li><li>Active Directory</li><li>Backup and disaster recovery</li><li>IT SOPs</li><li>Compliance</li></ul></div>
+      <div class="skill"><h3>Servers and virtualization</h3><ul>
+        <li>Proxmox VE (HA, auto-failover)</li><li>Ubuntu</li><li>RedHat</li><li>Windows Server</li><li>NAS and backup servers</li><li>Zimbra</li><li>Proxmox Mail Gateway</li><li>MS 365 Admin</li></ul></div>
+      <div class="skill"><h3>Facilities systems</h3><ul>
+        <li>IP and analog CCTV/NVR</li><li>IP PBX (VoIP, Asterisk)</li><li>Biometric access control</li><li>Meeting-room systems</li><li>Printers and projectors</li><li>Central UPS (40KVA, 3KVA)</li></ul></div>
+      <div class="skill" style="grid-column:1/-1"><h3>Operations and management</h3><ul>
+        <li>L1/L2 helpdesk</li><li>Ticket management</li><li>Onboarding and offboarding</li><li>IT clearance</li><li>Asset inventory</li><li>Vendor and SLA coordination</li><li>IT procurement and repairs</li><li>ERPNext and ERP support</li><li>Team leadership</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="training">
+  <div class="wrap">
+    <h2>Training and certifications</h2>
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>Training</th><th>Institute</th><th>Duration</th><th>Year</th></tr></thead>
+      <tbody>
+        <tr><td>Fortinet FortiGate Firewall NSE4</td><td>AAA Training Institute</td><td>36 hours</td><td>2025</td></tr>
+        <tr><td>System Administration with RedHat</td><td>Atova Technology</td><td>4 months</td><td>2024</td></tr>
+        <tr><td>Enterprise Virtualization Using Proxmox</td><td>CSL Training</td><td>24 hours</td><td>2024</td></tr>
+        <tr><td>CCNA (Cisco Certified Network Associate)</td><td>Atova Technology</td><td>4 months</td><td>2023</td></tr>
+        <tr><td>MikroTik (MTCNA + MTCRE) with OLT</td><td>Flash IT</td><td>3 months</td><td>2023</td></tr>
+        <tr><td>Certificate in Computer Science &amp; Application</td><td>Agami Multimedia Computer Training Center, Tongi</td><td>3 months</td><td>2014</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2 style="font-size:clamp(1.7rem,3.4vw,2.2rem);margin-bottom:28px;letter-spacing:-.015em">Education</h2>
+        <div class="tablewrap">
+        <table>
+          <thead><tr><th>Degree</th><th>Result</th><th>Year</th></tr></thead>
+          <tbody>
+            <tr><td>BSc in Electrical &amp; Electronic Engineering<br><span style="color:var(--steel)">Bangladesh University of Business and Technology (BUBT)</span></td><td>3.11 / 4.00</td><td>2021</td></tr>
+            <tr><td>HSC (Science)<br><span style="color:var(--steel)">Uttara Model College</span></td><td>4.92 / 5.00</td><td>2016</td></tr>
+            <tr><td>SSC (Science)<br><span style="color:var(--steel)">Shahajuddin Sarker Model School &amp; College</span></td><td>4.25 / 5.00</td><td>2014</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+      <div>
+        <h2 style="font-size:clamp(1.7rem,3.4vw,2.2rem);margin-bottom:28px;letter-spacing:-.015em">Recognition and community</h2>
+        <div class="award">
+          <strong>Service Commitment Award</strong>
+          <p style="margin:6px 0 0">Tritech Holdings, Vision, Values &amp; Growth Summit 2026, for dedication, teamwork and outstanding service.</p>
+        </div>
+        <p style="margin:20px 0 0;max-width:52ch">Class Representative in college and university; former Joint Event Secretary, BUBT EEE Club; Executive Member, BUBT IT Club; member of Youth School for Social Entrepreneurs (YSSE) and Tongi Blood Donation Group.</p>
+        <p style="margin:14px 0 0;color:var(--steel)">Languages: Bangla (native); English (reading high, writing and speaking working proficiency).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Open to conversations about IT infrastructure, network and systems roles. Email is the fastest way to reach me.</p>
+    <ul>
+      <li>Email: <a href="mailto:masumparvej.bubt@gmail.com">masumparvej.bubt@gmail.com</a></li>
+      <li>LinkedIn: <a href="https://linkedin.com/in/mdmasumparvej" target="_blank" rel="noopener">linkedin.com/in/mdmasumparvej</a></li>
+      <li>Location: Dhaka, Bangladesh</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y">2026</span> Md. Masum Parvej</div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
