@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Masum Parvej | System & Network Engineer</title>
+<meta name="description" content="Md Masum Parvej, Senior Executive IT and System & Network Engineer in Gazipur / Dhaka. Proxmox VE, Zimbra, MikroTik, structured networking and internal tools.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Md Masum Parvej | System & Network Engineer">
+<meta property="og:description" content="Reliable IT infrastructure, Linux servers and enterprise networks. 4.5+ years of experience.">
+<!-- TODO: replace with your deployed URL and a 1200x630 preview image -->
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%2306b6d4'%3EMP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Inter','system-ui','sans-serif'], mono: ['JetBrains Mono','monospace'] } } } };
+  try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.remove('dark'); } catch (e) {}
+</script>
+<style>
+  :root { --bg:#fafafa; --panel:#fff; --line:#e4e4e7; --text:#0a0a0b; --muted:#52525b; --cyan:#3b6a94; --green:#059669; --accent:#3b6a94; }
+  .dark { --bg:#0a0a0b; --panel:#111113; --line:#232326; --text:#f5f5f7; --muted:#9a9aa2; --cyan:#8ab4d8; --green:#34d399; --accent:#8ab4d8; }
+  html { scroll-behavior:smooth; scroll-padding-top:72px; }
+  body { background-color:var(--bg); color:var(--text); }
+  body::before { content:''; position:fixed; inset:0; z-index:-1; pointer-events:none; background:radial-gradient(ellipse 60% 50% at 50% 38%, rgba(255,255,255,.055), transparent 70%); }
+  .dark body::before { opacity:1 } html:not(.dark) body::before { opacity:.0 }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; }
+  .muted { color:var(--muted); }
+  .cy { color:var(--cyan); } .gr { color:var(--green); }
+  .pill { font-family:'JetBrains Mono',monospace; font-size:.75rem; padding:.25rem .6rem; border-radius:6px; border:1px solid var(--line); background:var(--bg); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.4rem; padding:.65rem 1.2rem; border-radius:8px; font-weight:600; font-size:.9rem; transition:transform .15s, background .15s; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn-primary { background:var(--text); color:var(--bg); }
+  .btn-outline { border:1px solid var(--line); color:var(--text); background:var(--panel); }
+  .btn-outline:hover { border-color:var(--muted); }
+  .card-hover { transition:transform .2s, border-color .2s; }
+  .card-hover:hover { transform:translateY(-4px); border-color:var(--cyan); }
+  .reveal { opacity:0; transform:translateY(16px); transition:opacity .6s, transform .6s; }
+  .reveal.in { opacity:1; transform:none; }
+  .filter-btn[aria-pressed="true"] { background:var(--text); color:var(--bg); border-color:var(--text); }
+
+  .sec-h { display:flex; align-items:center; gap:1.5rem; font-size:clamp(1.9rem,4vw,2.5rem); font-weight:600; letter-spacing:-.02em; }
+  .sec-h::after { content:''; flex:1; height:1px; background:var(--line); }
+  .skill-row { display:grid; grid-template-columns:minmax(0,13rem) 1fr; gap:.5rem 2rem; padding:1.35rem 0; border-bottom:1px solid var(--line); }
+  .skill-row:last-child { border-bottom:0; }
+  .skill-row dt { font-weight:600; }
+  .skill-row dd { color:var(--muted); }
+  @media (max-width:640px) { .skill-row { grid-template-columns:1fr; } }
+  .proj-card { display:flex; flex-direction:column; text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; transition:transform .25s, filter .25s, opacity .25s, border-color .25s, box-shadow .25s; }
+  .proj-vis { height:11rem; display:grid; place-items:center; position:relative; overflow:hidden; background:linear-gradient(135deg,#17171a,#1f2a33); border-bottom:1px solid var(--line); }
+  html:not(.dark) .proj-vis { background:linear-gradient(135deg,#eef2f6,#dde6ee); }
+  .proj-vis img { width:100%; height:100%; object-fit:cover; }
+  .proj-vis b { font-family:'JetBrains Mono',monospace; font-weight:500; font-size:1.05rem; color:var(--cyan); opacity:.85; padding:0 1rem; text-align:center; }
+  .proj-vis i { position:absolute; right:.6rem; bottom:.6rem; font-style:normal; font-size:.7rem; padding:.15rem .5rem; border-radius:4px; background:rgba(0,0,0,.6); color:#e4e4e7; }
+  @media (hover:hover) {
+    .proj-card:hover { transform:translateY(-4px); border-color:var(--muted); box-shadow:0 12px 30px rgba(0,0,0,.35); }
+    #projectGrid:hover .proj-card:not(:hover) { filter:blur(3px); opacity:.5; }
+  }
+  .tl2 { position:relative; margin-left:2rem; }
+  .tl2::before { content:''; position:absolute; left:5px; top:12px; bottom:0; width:1px; background:var(--line); }
+  .tl2 li { position:relative; padding-left:2.75rem; padding-bottom:2.75rem; }
+  .tl2 li::before { content:''; position:absolute; left:0; top:12px; width:12px; height:12px; border-radius:50%; background:var(--bg); border:2px solid var(--text); box-sizing:border-box; }
+  .tl2 li:first-child::before { background:var(--muted); }
+  .date-pill { display:inline-block; font-size:.85rem; color:var(--muted); background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:.45rem .8rem; }
+  .tl { border-left:2px solid var(--line); }
+  .tl-dot { position:absolute; left:-7px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--green); box-shadow:0 0 0 4px var(--bg); }
+  input, textarea { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:1rem 1.1rem; width:100%; color:var(--text); }
+  ::placeholder { color:var(--muted); opacity:.8; }
+  .ico-circle { width:48px; height:48px; flex:none; border-radius:50%; border:1px solid var(--line); background:var(--panel); display:grid; place-items:center; transition:border-color .2s, transform .2s; }
+  a.ico-circle:hover { border-color:var(--muted); transform:translateY(-2px); }
+  .ico-circle svg { width:20px; height:20px; }
+  input:focus, textarea:focus, a:focus-visible, button:focus-visible { outline:2px solid var(--cyan); outline-offset:2px; }
+  .err { color:#f87171; font-size:.8rem; min-height:1rem; }
+
+  .hero { min-height:calc(100vh - 64px); display:flex; flex-direction:column; justify-content:center; }
+  .hello { letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-size:1rem; }
+  .name { font-weight:800; letter-spacing:-.03em; line-height:1.05; font-size:clamp(2.4rem,8.2vw,6.2rem); min-height:1.1em; }
+  .caret { display:inline-block; width:2px; height:.85em; margin-left:6px; background:var(--text); vertical-align:-.08em; animation:blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity:0 } }
+  .role { font-weight:300; color:var(--muted); font-size:clamp(1.5rem,3.6vw,2.6rem); min-height:1.3em; }
+  .role .bar { display:inline-block; width:2px; height:.9em; background:var(--accent); margin:0 .35em; vertical-align:-.08em; }
+  .cur-dot, .cur-ring { position:fixed; top:0; left:0; z-index:100; pointer-events:none; border-radius:50%; opacity:0; transition:opacity .2s, width .2s, height .2s; }
+  .cur-dot { width:6px; height:6px; background:var(--text); margin:-3px 0 0 -3px; }
+  .cur-ring { width:30px; height:30px; border:1px solid var(--muted); margin:-15px 0 0 -15px; }
+  .cur-ring.big { width:52px; height:52px; margin:-26px 0 0 -26px; }
+  @media (hover:hover) and (pointer:fine) { body.has-cursor, body.has-cursor a, body.has-cursor button { cursor:none; } body.has-cursor input, body.has-cursor textarea { cursor:text; } }
+  @media (prefers-reduced-motion:reduce) { html{scroll-behavior:auto} .reveal{opacity:1;transform:none;transition:none} .caret{animation:none} .btn:hover,.card-hover:hover{transform:none} }
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-40 backdrop-blur border-b" style="border-color:var(--line);background:color-mix(in srgb,var(--bg) 85%,transparent)">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between" aria-label="Main">
+    <a href="#top" class="font-mono font-bold text-xl cy">MP.</a>
+    <ul class="hidden lg:flex gap-7 text-sm muted">
+      <li><a class="hover:text-[var(--cyan)]" href="#about">About</a></li>
+      <li><a class="hover:text-[var(--cyan)]" href="#experience">Experience</a></li>
+      <li><a class="hover:text-[var(--cyan)]" href="#skills">Skills</a></li>
+      <li><a class="hover:text-[var(--cyan)]" href="#projects">Projects</a></li>
+      <li><a class="hover:text-[var(--cyan)]" href="#certifications">Certifications</a></li>
+      <li><a class="hover:text-[var(--cyan)]" href="#contact">Contact</a></li>
+    </ul>
+    <div class="flex items-center gap-2">
+      <button id="themeBtn" class="panel w-10 h-10 grid place-items-center" aria-label="Toggle light or dark theme">
+        <svg id="icoSun" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg id="icoMoon" class="w-5 h-5 dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <!-- TODO: replace with the path/URL of your CV PDF -->
+      <a href="cv/Md-Masum-Parvej-CV.pdf" download class="btn btn-primary hidden sm:inline-flex">Download CV</a>
+      <button id="menuBtn" class="lg:hidden panel w-10 h-10 grid place-items-center" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="hidden lg:hidden border-t px-5 py-4" style="border-color:var(--line)">
+    <ul class="grid gap-3 text-sm">
+      <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#contact">Contact</a></li>
+      <li><a href="cv/Md-Masum-Parvej-CV.pdf" download class="cy font-semibold">Download CV</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="cur-dot" id="curDot"></div><div class="cur-ring" id="curRing"></div>
+<main id="top">
+<!-- HERO -->
+<section class="max-w-6xl mx-auto px-5 hero pb-14">
+  <p class="hello">Hello, I'm</p>
+  <h1 class="name mt-4" aria-label="Md Masum Parvej"><span id="typeName" aria-hidden="true"></span><span class="caret" id="caret" aria-hidden="true"></span></h1>
+  <p class="role mt-3" aria-label="System and Network Engineer"><span id="typeRole" aria-hidden="true"></span></p>
+  <p class="mt-6 max-w-xl muted text-lg leading-relaxed">Building reliable IT infrastructure, Linux servers &amp; enterprise networks. 4.5+ years running Proxmox HA clusters, Zimbra mail, MikroTik/Cisco networks and CCTV across a head office, factory and sister-concern sites.</p>
+  <div class="mt-8 flex flex-wrap items-center gap-3">
+    <a href="#projects" class="btn btn-primary">View Projects</a>
+    <a href="#contact" class="btn btn-outline">Contact Me</a>
+    <!-- TODO: replace the three URLs below with your real profiles -->
+    <span class="flex gap-4 ml-2 text-sm muted">
+      <a class="hover:text-[var(--text)]" href="https://www.linkedin.com/in/mdmasumparvej" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="hover:text-[var(--text)]" href="https://github.com/your-github" target="_blank" rel="noopener">GitHub</a>
+      <a class="hover:text-[var(--text)]" href="mailto:masumparvej.bubt@gmail.com">Email</a>
+    </span>
+  </div>
+  <dl class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4">
+    <div class="panel p-5 card-hover"><dt class="font-mono text-xl font-medium">4.5+ Years</dt><dd class="muted text-sm mt-1">IT Infrastructure</dd></div>
+    <div class="panel p-5 card-hover"><dt class="font-mono text-xl font-medium">Proxmox &amp; Linux</dt><dd class="muted text-sm mt-1">Virtualization &amp; Storage</dd></div>
+    <div class="panel p-5 card-hover"><dt class="font-mono text-xl font-medium">Multi-Floor</dt><dd class="muted text-sm mt-1">Rack &amp; CCTV Rollouts</dd></div>
+    <div class="panel p-5 card-hover"><dt class="font-mono text-xl font-medium">Service Award</dt><dd class="muted text-sm mt-1">Tritech Summit 2026</dd></div>
+  </dl>
+</section>
+
+<!-- ABOUT & EXPERIENCE -->
+<section id="about" class="max-w-6xl mx-auto px-5 py-16 reveal">
+  <h2 class="sec-h">About</h2>
+  <div class="mt-8 grid md:grid-cols-2 gap-6">
+    <div class="panel p-6">
+      <h3 class="font-semibold text-lg">Engineering approach</h3>
+      <p class="muted mt-3 leading-relaxed">I design for uptime first: redundant storage, tested backups and clear recovery steps. Security is part of the build, from SSL/TLS and network segmentation to access auditing. Wherever possible I choose cost-effective open-source stacks and automate repeat work.</p>
+    </div>
+    <div class="panel p-6">
+      <h3 class="font-semibold text-lg">Background</h3>
+      <p class="muted mt-3 leading-relaxed">B.Sc. in Electrical &amp; Electronic Engineering from Bangladesh University of Business and Technology (BUBT), 2021 (CGPA 3.11 / 4.00). My electrical background shows in the physical layer: clean cabling, racks, PoE power budgets and CCTV rollouts that last.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="max-w-6xl mx-auto px-5 py-16 reveal">
+  <h2 class="sec-h">Experience</h2>
+  <ol class="tl2 mt-10">
+    <li><span class="date-pill">Jun 2023 - Present</span>
+      <h3 class="font-bold text-xl mt-4">Sr. Executive (IT)</h3>
+      <p class="muted mt-1">Tritech Building Services Ltd. | Bashundhara, Dhaka</p>
+      <p class="muted mt-3 max-w-3xl leading-relaxed">Lead the IT support team and maintain LAN/WAN, Wi-Fi, VPN, MikroTik and Cisco networks across the head office, factory, stores and sister-concern offices. Administer Proxmox VE HA clusters with auto-failover, Linux environments for Frappe/ERPNext, Zimbra, Proxmox Mail Gateway and Microsoft 365. Run daily automated backups with offsite retention, IP CCTV, IP PBX/VoIP and biometric access control, and maintain the 40KVA &amp; 3KVA UPS.</p></li>
+    <li><span class="date-pill">May 2022 - Jun 2023</span>
+      <h3 class="font-bold text-xl mt-4">Executive (IT)</h3>
+      <p class="muted mt-1">Fashion Step Ltd. (Garments Factory) | Tongi, Gazipur</p>
+      <p class="muted mt-3 max-w-3xl leading-relaxed">L1/L2 onsite and remote support, MikroTik and Cisco network upkeep, Windows Server and Linux, Samba, DNS and web hosting, ERP/Payroll/Production module support and daily automated backups. Upgraded factory analog CCTV to digital.</p></li>
+    <li><span class="date-pill">Oct 2021 - Feb 2022</span>
+      <h3 class="font-bold text-xl mt-4">Electrical Intern</h3>
+      <p class="muted mt-1">Sun Yad Polyvinyl Ltd. | Joydebpur, Gazipur</p>
+      <p class="muted mt-3 max-w-3xl leading-relaxed">Maintained and troubleshot VFDs, inverters, motors, transformers and PFI plants, operated Waukesha gas generators and boilers, and did basic PLC programming.</p></li>
+  </ol>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="max-w-6xl mx-auto px-5 py-16 reveal">
+  <h2 class="sec-h">Skills</h2>
+  <dl class="mt-8 md:ml-10" id="skillGrid"></dl>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="max-w-6xl mx-auto px-5 py-16 reveal">
+  <h2 class="sec-h">Projects</h2>
+  <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Filter projects">
+    <button class="filter-btn pill" data-f="all" aria-pressed="true">All</button>
+    <button class="filter-btn pill" data-f="Infrastructure" aria-pressed="false">Infrastructure</button>
+    <button class="filter-btn pill" data-f="Networking" aria-pressed="false">Networking</button>
+    <button class="filter-btn pill" data-f="Internal Tools" aria-pressed="false">Internal Tools</button>
+  </div>
+  <div id="projectGrid" class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="max-w-6xl mx-auto px-5 py-16 reveal">
+  <h2 class="sec-h">Certifications, training &amp; memberships</h2>
+  <ul class="mt-8 grid md:grid-cols-2 gap-4">
+    <li class="panel p-5"><p class="font-semibold">Fortinet FortiGate Firewall (NSE4)</p><p class="muted text-sm mt-1">AAA Training Institute, 36 hours, 2025</p></li>
+    <li class="panel p-5"><p class="font-semibold">System Administration with RedHat</p><p class="muted text-sm mt-1">Atova Technology, 4 months, 2024</p></li>
+    <li class="panel p-5"><p class="font-semibold">Enterprise Virtualization Using Proxmox</p><p class="muted text-sm mt-1">CSL Training, 24 hours, 2024</p></li>
+    <li class="panel p-5"><p class="font-semibold">CCNA (Cisco Certified Network Associate)</p><p class="muted text-sm mt-1">Atova Technology, 4 months, 2023</p></li>
+    <li class="panel p-5"><p class="font-semibold">MikroTik (MTCNA + MTCRE) with OLT</p><p class="muted text-sm mt-1">Flash IT, 3 months, 2023</p></li>
+    <!-- TODO: keep or remove the next two if they no longer apply (they were not in your CV) -->
+    <li class="panel p-5"><p class="font-semibold">Cybersecurity courses</p><p class="muted text-sm mt-1">Network Defense, Ethical Hacking Fundamentals, ISMS, Securium Academy</p></li>
+    <li class="panel p-5"><p class="font-semibold">Cybersecurity Awareness &amp; AI Governance</p><p class="muted text-sm mt-1">NICTF, Nov 2026</p></li>
+    <li class="panel p-5"><p class="font-semibold">B.Sc. in Electrical &amp; Electronic Engineering</p><p class="muted text-sm mt-1">BUBT, 2021, CGPA 3.11 / 4.00</p></li>
+    <li class="panel p-5"><p class="font-semibold">Member, Bangladesh Computer Society (BCS)</p><p class="muted text-sm mt-1">Professional membership</p></li>
+    <li class="panel p-5" style="border-color:var(--green)"><p class="font-semibold gr">Service Commitment Award</p><p class="muted text-sm mt-1">Tritech Holdings, Vision, Values &amp; Growth Summit 2026, for dedication, teamwork and outstanding service</p></li>
+  </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="max-w-6xl mx-auto px-5 py-16 reveal">
+  <h2 class="sec-h">Get In Touch</h2>
+  <div class="mt-12 grid lg:grid-cols-2 gap-12">
+    <div>
+      <p class="muted text-xl">Let's get in touch</p>
+      <ul class="mt-8 space-y-6">
+        <li class="flex items-center gap-4"><span class="ico-circle"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div><p class="muted text-sm font-semibold">Email</p><a class="font-medium hover:underline" href="mailto:masumparvej.bubt@gmail.com">masumparvej.bubt@gmail.com</a></div></li>
+        <li class="flex items-center gap-4"><span class="ico-circle"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div><p class="muted text-sm font-semibold">Phone / WhatsApp</p><a class="font-medium hover:underline" href="https://wa.me/8801515692472" target="_blank" rel="noopener">+880 1515-692472</a></div></li>
+        <li class="flex items-center gap-4"><span class="ico-circle"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <div><p class="muted text-sm font-semibold">Location</p><p class="font-medium">Dhaka / Gazipur, Bangladesh</p></div></li>
+      </ul>
+      <div class="mt-8 flex gap-3">
+        <a class="ico-circle !w-10 !h-10" href="https://www.linkedin.com/in/mdmasumparvej" target="_blank" rel="noopener" aria-label="LinkedIn"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.700V21h-4z"/></svg></a>
+        <!-- TODO: replace with your GitHub profile -->
+        <a class="ico-circle !w-10 !h-10" href="https://github.com/your-github" target="_blank" rel="noopener" aria-label="GitHub"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.200.7-3.900-1.400-3.900-1.400-.5-1.300-1.300-1.700-1.300-1.700-1-.7.100-.7.100-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.700 1.300 3.300 1 .1-.7.400-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.4.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5z"/></svg></a>
+        <a class="ico-circle !w-10 !h-10" href="https://wa.me/8801515692472" target="_blank" rel="noopener" aria-label="WhatsApp"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14.100c-.2.600-1.300 1.200-1.800 1.200-.5.100-1.100.1-3.600-.9-3-1.300-4.900-4.400-5.100-4.600-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.3-.3.600-.3.800-.3h.600c.2 0 .4 0 .6.500l.9 2.100c.1.200.1.400 0 .5l-.4.600-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.100.5.100.7-.1l1-1.200c.2-.3.400-.2.700-.1l2 1c.3.100.5.200.5.300.1.100.1.600-.1 1.200z"/></svg></a>
+        <a class="ico-circle !w-10 !h-10" href="mailto:masumparvej.bubt@gmail.com" aria-label="Email"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+      </div>
+    </div>
+    <form id="contactForm" class="grid gap-4 content-start" novalidate>
+      <div><label for="cName" class="sr-only">Your name</label><input id="cName" name="name" autocomplete="name" placeholder="Your Name"><p class="err" data-e="name"></p></div>
+      <div><label for="cEmail" class="sr-only">Your email</label><input id="cEmail" name="email" type="email" autocomplete="email" placeholder="Your Email"><p class="err" data-e="email"></p></div>
+      <div><label for="cSubject" class="sr-only">Subject</label><input id="cSubject" name="subject" placeholder="Subject"><p class="err" data-e="subject"></p></div>
+      <div><label for="cMsg" class="sr-only">Your message</label><textarea id="cMsg" name="message" rows="6" placeholder="Your Message"></textarea><p class="err" data-e="message"></p></div>
+      <div><button class="btn btn-primary" type="submit" style="border-radius:6px;padding:.9rem 1.8rem">Send Message</button></div>
+      <p id="formStatus" class="text-sm" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="border-t mt-10" style="border-color:var(--line)">
+  <div class="max-w-6xl mx-auto px-5 py-8 flex flex-wrap items-center justify-between gap-4 text-sm muted">
+    <p>&copy; <span id="yr"></span> Md Masum Parvej. All rights reserved.</p>
+    <a href="#top" class="btn btn-outline">Back to top</a>
+  </div>
+</footer>
+
+<!-- PROJECT MODAL -->
+<div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" style="background:rgba(2,6,23,.75)" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="panel max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative">
+    <button id="mClose" class="absolute top-4 right-4 w-9 h-9 grid place-items-center muted hover:text-[var(--cyan)]" aria-label="Close dialog">&#10005;</button>
+    <p id="mCat" class="font-mono text-xs cy"></p>
+    <h3 id="mTitle" class="text-2xl font-extrabold mt-1 pr-8"></h3>
+    <!-- TODO: add a screenshot per project by setting `img` in the PROJECTS array below -->
+    <img id="mImg" class="hidden mt-4 rounded-lg w-full" alt="">
+    <p id="mDesc" class="muted mt-4 leading-relaxed"></p>
+    <ul id="mPoints" class="mt-4 list-disc pl-5 space-y-1 text-sm"></ul>
+    <div id="mTags" class="mt-5 flex flex-wrap gap-2"></div>
+  </div>
+</div>
+
+<script>
+const SKILLS = [
+  ['IT Infrastructure & Network', ['LAN/WAN','Wi-Fi','VPN','MikroTik','Cisco CCNA','UniFi (VLAN, STP)','Ubiquiti radio links','DNS & DHCP','Multi-site networking','PoE switching','Structured cabling']],
+  ['Servers & Virtualization', ['Proxmox VE (HA clusters, auto-failover)','Linux (Ubuntu, RedHat)','Windows Server','TrueNAS','Samba','NAS & backup servers','Zimbra','Proxmox Mail Gateway','MS 365 Admin']],
+  ['Security & Governance', ['FortiGate firewall (NSE4 trained)','Endpoint protection','Active Directory','Backup & disaster recovery','Certbot (SSL/TLS)','Ethical Hacking Fundamentals','ISMS','IT SOPs & compliance']],
+  ['Facilities Systems', ['IP & analog CCTV/NVR','IP PBX (VoIP, Asterisk)','Biometric access control','Central UPS (40KVA & 3KVA)','Meeting-room AV']],
+  ['IT Operations', ['L1/L2 helpdesk','Ticket management','Onboarding / offboarding','IT asset inventory','Vendor & ISP coordination','IT procurement','ERPNext support','Team leadership']],
+  ['Web & Internal Tools', ['HTML5','Tailwind CSS','JavaScript','Real-time log dashboards']]
+];
+
+// TODO: add `img: 'images/your-screenshot.png'` to any project to show a screenshot in its modal
+const PROJECTS = [
+  { title:'Proxmox HA Cluster & Backup Platform', cat:'Infrastructure',
+    desc:'High-availability virtualization for production workloads, with automated backups and disaster recovery.',
+    points:['Proxmox VE HA clusters with auto-failover','Linux production environments for Frappe and ERPNext','Daily automated backups with offsite retention','Data center design for Tritech Building Services Ltd.'],
+    tags:['Proxmox VE','Linux','Backup','ERPNext'] },
+  { title:'Samba full_audit Real-Time Monitoring Dashboard', cat:'Internal Tools',
+    desc:'A custom dashboard that tracks file activity across network shares in real time, so IT can see who changed what and when.',
+    points:['Tracks copy, paste, cut, create, rename and delete actions','Maps IP addresses to users and departments','Built on Samba full_audit logs'],
+    tags:['Samba','Linux','JavaScript','Logging'] },
+  { title:'Toten 9U Server Rack & Multi-Floor Network Deployment', cat:'Networking',
+    desc:'Structured cabling and rack architecture for Spicerra Central Kitchen and Vistanex Holdings Ltd.',
+    points:['D-Link 24-port patch panels','BDCOM S2528-P PoE switch and Cudy FS1018PS1 PoE+ switch','Cudy WR3000 Wi-Fi 6 mesh routers across floors'],
+    tags:['Structured Cabling','PoE','Wi-Fi 6','Rack'] },
+  { title:'Corporate Office & Retail IT / CCTV Rollouts', cat:'Infrastructure',
+    desc:'End-to-end IT, network and surveillance deployments for Tritech and its sister concerns.',
+    points:['Tritech Building Services Ltd.: IP CCTV and multi-site store networking','Vistanex Holding Ltd.: full office IT setup with LAN, IP-PBX, CCTV and Dish line','R4S Solution Ltd.: full office IT setup with backup server','Spicerra Food Craft Ltd.: full-scale workplace IT setup (ongoing)','Fashion Step Ltd.: analog to digital CCTV and Ubiquiti office-to-store radio link','Billah Resources Ltd.: MikroTik router and CCTV'],
+    tags:['Networking','CCTV','NVR','Deployment'] },
+  { title:'Biometric Attendance & Access Control Dashboard', cat:'Internal Tools',
+    desc:'A single-page HTML/Tailwind prototype for viewing employee attendance logs and monitoring access devices.',
+    points:['Employee attendance log view','Access device status monitoring','Single file, no backend needed for the prototype'],
+    tags:['HTML5','Tailwind CSS','JavaScript'] },
+  { title:'Custom Bank Cheque Printing Utility', cat:'Internal Tools',
+    desc:'A browser-based printer for 9 cm × 19 cm cheques, designed for accurate alignment on pre-printed stock.',
+    points:['Drag-and-drop field alignment','Date spacing controls','Presets for 5 banks'],
+    tags:['JavaScript','Print CSS','Browser-based'] }
+];
+
+const $ = (s, r=document) => r.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// Skills
+$('#skillGrid').innerHTML = SKILLS.map(([t, items]) => `<div class="skill-row"><dt>${esc(t)}</dt><dd>${items.map(esc).join(', ')}</dd></div>`).join('');
+
+// Projects + filter
+const grid = $('#projectGrid');
+function renderProjects(f='all') {
+  grid.innerHTML = PROJECTS.map((p, i) => ({p, i})).filter(({p}) => f==='all' || p.cat===f).map(({p, i}) =>
+    `<button class="proj-card" data-i="${i}" aria-haspopup="dialog">
+      <span class="proj-vis">${p.img ? `<img src="${p.img}" alt="">` : `<b>${esc(p.tags[0])} / ${esc(p.cat)}</b>`}</span>
+      <span class="p-6 flex flex-col flex-1">
+        <span class="font-semibold text-lg">${esc(p.title)}</span>
+        <span class="muted text-sm mt-2 flex-1 leading-relaxed">${esc(p.desc)}</span>
+        <span class="mt-4 flex flex-wrap gap-2">${p.tags.map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</span>
+      </span>
+    </button>`).join('');
+}
+renderProjects();
+document.querySelectorAll('.filter-btn').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.filter-btn').forEach(x => x.setAttribute('aria-pressed', x===b));
+  renderProjects(b.dataset.f);
+}));
+
+// Modal
+const modal = $('#modal'); let lastFocus;
+function openModal(i) {
+  const p = PROJECTS[i]; lastFocus = document.activeElement;
+  $('#mCat').textContent = p.cat; $('#mTitle').textContent = p.title; $('#mDesc').textContent = p.desc;
+  $('#mPoints').innerHTML = p.points.map(x=>`<li>${esc(x)}</li>`).join('');
+  $('#mTags').innerHTML = p.tags.map(t=>`<span class="pill">${esc(t)}</span>`).join('');
+  const img = $('#mImg'); if (p.img) { img.src = p.img; img.alt = p.title + ' screenshot'; img.classList.remove('hidden'); } else img.classList.add('hidden');
+  modal.classList.remove('hidden'); modal.classList.add('flex'); document.body.style.overflow = 'hidden'; $('#mClose').focus();
+}
+function closeModal() { modal.classList.add('hidden'); modal.classList.remove('flex'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+grid.addEventListener('click', e => { const c = e.target.closest('[data-i]'); if (c) openModal(+c.dataset.i); });
+$('#mClose').addEventListener('click', closeModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal(); });
+
+// Theme
+$('#themeBtn').addEventListener('click', () => {
+  const dark = document.documentElement.classList.toggle('dark');
+  try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+});
+
+// Mobile menu
+const mb = $('#menuBtn'), mm = $('#mobileMenu');
+mb.addEventListener('click', () => { const open = mm.classList.toggle('hidden') === false; mb.setAttribute('aria-expanded', open); });
+mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.add('hidden'); mb.setAttribute('aria-expanded', false); }));
+
+// Scroll reveal
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Contact form
+// TODO: for Formspree, set FORMSPREE_URL to https://formspree.io/f/yourFormId. Leave empty to use the mailto fallback.
+const FORMSPREE_URL = '';
+const MAIL_TO = 'masumparvej.bubt@gmail.com'; // TODO: your real email
+const form = $('#contactForm'), status = $('#formStatus');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(form)); const err = {};
+  if (!d.name.trim()) err.name = 'Enter your name.';
+  if (d.subject.trim().length < 3) err.subject = 'Enter a subject, at least 3 characters.';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) err.email = 'Enter a valid email address, like name@example.com.';
+  if (d.message.trim().length < 10) err.message = 'Write at least 10 characters.';
+  form.querySelectorAll('[data-e]').forEach(p => p.textContent = err[p.dataset.e] || '');
+  status.textContent = ''; if (Object.keys(err).length) return;
+  if (FORMSPREE_URL) {
+    try {
+      const r = await fetch(FORMSPREE_URL, { method:'POST', headers:{'Accept':'application/json'}, body:new FormData(form) });
+      if (!r.ok) throw 0;
+      status.className = 'text-sm gr'; status.textContent = 'Message sent. I will reply by email.'; form.reset();
+    } catch { status.className = 'text-sm text-red-400'; status.textContent = 'Message not sent. Check your connection and try again.'; }
+  } else {
+    location.href = `mailto:${MAIL_TO}?subject=${encodeURIComponent(d.subject + ' (from ' + d.name + ')')}&body=${encodeURIComponent(d.message + '\n\n' + d.name + ' (' + d.email + ')')}`;
+    status.className = 'text-sm gr'; status.textContent = 'Opening your email app to send the message.';
+  }
+});
+
+// Hero typing effect
+(function () {
+  const n = $('#typeName'), r = $('#typeRole'), caret = $('#caret');
+  const NAME = 'Md Masum Parvej', ROLE_A = 'System', ROLE_B = 'Network Engineer';
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    n.textContent = NAME; r.innerHTML = ROLE_A + '<span class="bar"></span>' + ROLE_B; return;
+  }
+  let i = 0;
+  (function typeName() {
+    n.textContent = NAME.slice(0, ++i);
+    if (i < NAME.length) setTimeout(typeName, 95);
+    else setTimeout(typeRole, 350);
+  })();
+  function typeRole() {
+    const full = ROLE_A + '|' + ROLE_B; let j = 0;
+    (function step() {
+      j++; const t = full.slice(0, j);
+      r.innerHTML = t.replace('|', '<span class="bar"></span>');
+      if (j < full.length) setTimeout(step, 55);
+    })();
+  }
+})();
+
+// Custom cursor (dot + trailing ring), mouse devices only
+(function () {
+  if (!matchMedia('(hover:hover) and (pointer:fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const dot = $('#curDot'), ring = $('#curRing'); let x = 0, y = 0, rx = 0, ry = 0, on = false;
+  addEventListener('mousemove', e => {
+    x = e.clientX; y = e.clientY;
+    if (!on) { on = true; rx = x; ry = y; document.body.classList.add('has-cursor'); dot.style.opacity = ring.style.opacity = 1; }
+    dot.style.transform = `translate(${x}px,${y}px)`;
+    ring.classList.toggle('big', !!e.target.closest('a,button,[data-i]'));
+  });
+  document.addEventListener('mouseleave', () => { dot.style.opacity = ring.style.opacity = 0; });
+  document.addEventListener('mouseenter', () => { if (on) dot.style.opacity = ring.style.opacity = 1; });
+  (function loop() { rx += (x - rx) * .16; ry += (y - ry) * .16; ring.style.transform = `translate(${rx}px,${ry}px)`; requestAnimationFrame(loop); })();
+})();
+$('#yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
